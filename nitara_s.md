@@ -1,1 +1,0 @@
-This web app is a simulator that uses information from google maps 
