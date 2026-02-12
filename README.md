@@ -2,14 +2,14 @@
 
 ## Description
 <!-- Provide a clear and concise description of your changes -->
-
+Added an image to the icons folder and the file Manasa.md to the root.
 
 ## Type of Change
 <!-- Mark the relevant option with an 'x' -->
 - [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] New feature (non-breaking change which adds functionality)
+- [X] New feature (non-breaking change which adds functionality)
 - [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
-- [ ] Documentation update
+- [X] Documentation update
 - [ ] Refactoring (no functional changes)
 - [ ] Performance improvement
 - [ ] Other (please describe):
@@ -21,8 +21,8 @@
 ## Pre-Submission Checklist
 
 ### Code Review Preparation
-- [ ] I have performed a self-review and reviewed the changed files
-- [ ] My code follows the project's style guidelines and passes linting
+- [X] I have performed a self-review and reviewed the changed files
+- [X] My code follows the project's style guidelines and passes linting
 - [ ] I have added comments in hard-to-understand areas and updated documentation
 
 ### Testing (Ignore for the first PR)
